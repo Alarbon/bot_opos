@@ -1,67 +1,67 @@
 {
-  "run_id": "46283369561",
+  "run_id": "46504759912",
   "event": "schedule",
-  "url": "https://github.com/Alarbon/bot_opos/actions/runs/46283369561",
+  "url": "https://github.com/Alarbon/bot_opos/actions/runs/46504759912",
   "status": "success",
-  "finished_at": "2026-11-29T16:28:28.292275+00:00",
-  "started_at": "2026-11-29T17:20:10.047864+01:00",
+  "finished_at": "2026-11-30T20:28:39.045810+00:00",
+  "started_at": "2026-11-30T21:19:33.030320+01:00",
   "collection": {
     "sources_attempted": 10,
-    "fetched": 7,
-    "included": 1,
-    "created": 0,
+    "fetched": 9,
+    "included": 2,
+    "created": 1,
     "updated": 0,
     "unchanged": 1,
-    "filtered": 6,
+    "filtered": 7,
     "reminders": 0,
     "errors": {
-      "bop_jaen": "ConnectionError: HTTPSConnectionPool(host='bophistorico.dipujaen.es', port=443): Max retries exceeded with url: /results.vm?c=1&f=&l=100&lang=es&o=&p=0&s=0&t=-creation&view=boletin&d=creation&d=2026&d=11&d=24&d=2026&d=11&d=29 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='bophistorico.dipujaen.es', port=443): Read timed out. (read timeout=25)\"))",
+      "bop_jaen": "ConnectionError: HTTPSConnectionPool(host='bophistorico.dipujaen.es', port=443): Max retries exceeded with url: /results.vm?c=1&f=&l=100&lang=es&o=&p=0&s=0&t=-creation&view=boletin&d=creation&d=2026&d=11&d=24&d=2026&d=11&d=30 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='bophistorico.dipujaen.es', port=443): Read timed out. (read timeout=25)\"))",
+      "iaap": "ConnectionError: HTTPSConnectionPool(host='www.juntadeandalucia.es', port=443): Max retries exceeded with url: /organismos/iaap/servicios/anuncios.html?f%5B0%5D=areas_de_actividad_iaap%3A2317 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
       "diputacion_jaen": "ConnectionError: HTTPSConnectionPool(host='sede.dipujaen.es', port=443): Max retries exceeded with url: /api/tablon/getall (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='sede.dipujaen.es', port=443): Read timed out. (read timeout=25)\"))"
     },
     "warnings": {
-      "iaap": "iaap: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: portalempleopublico.juntadeandalucia.es: ConnectTimeout",
       "ayuntamiento_martos": "ayuntamiento_martos: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48532/acta-del-tribunal-de-seleccion-de-la-fase-de-oposicion-supuesto-practico-de-una-plaza-de-ingeniero-de-informatica-de-fecha-23-de-julio-de-2026-vacante-en-la-plantilla-de-personal-funcionario-del-e.pdf (ValueError); PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48380/acta-del-tribunal-calificador-del-proceso-selectivo-para-la-provision-mediante-oposicion-libre-de-una-plaza-de-ingeniero-a-informatico-a-celebrada-el-dia-17-de-julio-de-2026-relativa-a-la-lectura.pdf (ValueError); PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48303/acta-del-tribunal-de-seleccion-fase-de-oposicion-de-una-plaza-de-ingeniero-a-informatico-a-de-fecha-14-de-julio-de-2026-por-el-sistema-de-oposicion-libre-y-fecha-para-la-lectura-del-ejercicio.pdf (ValueError)"
     },
     "compatible": 0,
-    "review": 1,
+    "review": 2,
     "not_compatible": 0,
-    "notified_new": 0,
+    "notified_new": 1,
     "silent_new": 0,
-    "pending_notifications": 0,
-    "duration_seconds": 492.5,
+    "pending_notifications": 1,
+    "duration_seconds": 540.5,
     "sources": {
       "sas": {
-        "window_start": "2026-11-28",
+        "window_start": "2026-11-29",
         "found": 1,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-11-29",
+        "covered_through": "2026-11-30",
         "detail": "",
-        "duration_seconds": 8.2
+        "duration_seconds": 15.4
       },
       "boe": {
-        "window_start": "2026-11-28",
-        "found": 2,
-        "included": 0,
-        "created": 0,
+        "window_start": "2026-11-29",
+        "found": 1,
+        "included": 1,
+        "created": 1,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-11-29",
+        "covered_through": "2026-11-30",
         "detail": "",
-        "duration_seconds": 2.6
+        "duration_seconds": 1.1
       },
       "boja": {
-        "window_start": "2026-11-28",
-        "found": 0,
+        "window_start": "2026-11-29",
+        "found": 3,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-11-29",
+        "covered_through": "2026-11-30",
         "detail": "",
-        "duration_seconds": 14.4
+        "duration_seconds": 1.8
       },
       "bop_jaen": {
         "window_start": "2026-11-24",
@@ -70,8 +70,8 @@
         "created": 0,
         "updated": 0,
         "status": "ERROR",
-        "detail": "ConnectionError: HTTPSConnectionPool(host='bophistorico.dipujaen.es', port=443): Max retries exceeded with url: /results.vm?c=1&f=&l=100&lang=es&o=&p=0&s=0&t=-creation&view=boletin&d=creation&d=2026&d=11&d=24&d=2026&d=11&d=29 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='bophistorico.dipujaen.es', port=443): Read timed out. (read timeout=25)\"))",
-        "duration_seconds": 208.9
+        "detail": "ConnectionError: HTTPSConnectionPool(host='bophistorico.dipujaen.es', port=443): Max retries exceeded with url: /results.vm?c=1&f=&l=100&lang=es&o=&p=0&s=0&t=-creation&view=boletin&d=creation&d=2026&d=11&d=24&d=2026&d=11&d=30 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='bophistorico.dipujaen.es', port=443): Read timed out. (read timeout=25)\"))",
+        "duration_seconds": 208.4
       },
       "iaap": {
         "window_start": "2026-10-30",
@@ -79,10 +79,9 @@
         "included": 0,
         "created": 0,
         "updated": 0,
-        "status": "PARTIAL",
-        "covered_through": null,
-        "detail": "iaap: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: portalempleopublico.juntadeandalucia.es: ConnectTimeout",
-        "duration_seconds": 105.5
+        "status": "ERROR",
+        "detail": "ConnectionError: HTTPSConnectionPool(host='www.juntadeandalucia.es', port=443): Max retries exceeded with url: /organismos/iaap/servicios/anuncios.html?f%5B0%5D=areas_de_actividad_iaap%3A2317 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+        "duration_seconds": 159.8
       },
       "ayuntamiento_martos": {
         "window_start": "2026-11-01",
@@ -93,29 +92,29 @@
         "status": "PARTIAL",
         "covered_through": null,
         "detail": "ayuntamiento_martos: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48532/acta-del-tribunal-de-seleccion-de-la-fase-de-oposicion-supuesto-practico-de-una-plaza-de-ingeniero-de-informatica-de-fecha-23-de-julio-de-2026-vacante-en-la-plantilla-de-personal-funcionario-del-e.pdf (ValueError); PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-pl",
-        "duration_seconds": 31.9
+        "duration_seconds": 34.8
       },
       "ayuntamiento_torredelcampo": {
-        "window_start": "2026-11-28",
+        "window_start": "2026-11-29",
         "found": 0,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-11-29",
+        "covered_through": "2026-11-30",
         "detail": "",
-        "duration_seconds": 2.2
+        "duration_seconds": 2.4
       },
       "ayuntamiento_jaen": {
-        "window_start": "2026-11-28",
+        "window_start": "2026-11-29",
         "found": 0,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-11-29",
+        "covered_through": "2026-11-30",
         "detail": "",
-        "duration_seconds": 12.1
+        "duration_seconds": 11.1
       },
       "diputacion_jaen": {
         "window_start": "2026-11-26",
@@ -125,25 +124,25 @@
         "updated": 0,
         "status": "ERROR",
         "detail": "ConnectionError: HTTPSConnectionPool(host='sede.dipujaen.es', port=443): Max retries exceeded with url: /api/tablon/getall (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='sede.dipujaen.es', port=443): Read timed out. (read timeout=25)\"))",
-        "duration_seconds": 105.0
+        "duration_seconds": 104.2
       },
       "universidad_jaen": {
-        "window_start": "2026-11-28",
+        "window_start": "2026-11-29",
         "found": 2,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-11-29",
+        "covered_through": "2026-11-30",
         "detail": "",
-        "duration_seconds": 1.6
+        "duration_seconds": 1.5
       }
     },
     "outcome": "PARTIAL"
   },
   "delivery": {
-    "claimed": 0,
-    "sent": 0,
+    "claimed": 1,
+    "sent": 1,
     "retryable": 0,
     "uncertain": 0,
     "suppressed": 0,
