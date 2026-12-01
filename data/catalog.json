@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-11-30T20:28:37+00:00",
+  "generated_at": "2026-12-01T07:56:50+00:00",
   "processes": [
     {
       "source": "boe",
@@ -46,7 +46,7 @@
       "aliases": [],
       "category": "REVIEW",
       "review_reason": "grupo no permitido o no confirmado (solo B/C1); titulacion compatible no confirmada",
-      "followed": false,
+      "followed": true,
       "last_seen": "2026-11-30T20:19:49+00:00",
       "last_changed": "2026-11-30T20:19:49+00:00",
       "history": [
