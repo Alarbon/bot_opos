@@ -1,7 +1,57 @@
 {
   "version": 2,
-  "generated_at": "2026-12-01T07:56:50+00:00",
+  "generated_at": "2026-12-02T04:43:36+00:00",
   "processes": [
+    {
+      "source": "boja",
+      "source_id": "4d8b86ee-319f-4659-baad-db92d32ce478",
+      "title": "Resolución de 26 de noviembre de 2026, de la Dirección General de Personal del Servicio Andaluz de Salud, por la que se aprueban las listas provisionales de personas aspirantes que superan el concurso-oposición correspondiente a las pruebas selectivas, por los sistemas de acceso libre y promoción interna, de Técnico/a Medio-Gestión Función Administrativa, opción Informática, convocadas en desarrollo de las Ofertas de Empleo Público para los años 2022, 2023 y 2024.",
+      "organisation": "Consejería de Presidencia, Sanidad y Emergencias",
+      "url": "https://www.juntadeandalucia.es/boja/2026/232/21",
+      "publication_date": "2026-12-01",
+      "summary": "Resolución de 26 de noviembre de 2026, de la Dirección General de Personal del Servicio Andaluz de Salud, por la que se aprueban las listas provisionales de personas aspirantes que superan el concurso-oposición correspondiente a las pruebas selectivas, por los sistemas de acceso libre y promoción interna, de Técnico/a Medio-Gestión Función Administrativa, opción Informática, convocadas en desarrollo de las Ofertas de Empleo Público para los años 2022, 2023 y 2024.",
+      "reference": "",
+      "official_references": [],
+      "links": [
+        {
+          "source": "boja",
+          "url": "https://juntadeandalucia.es/eboja/2026/232/BOJA26-232-00003-15770-01_00346998.pdf",
+          "reference": "disposition.2026.232.21",
+          "label": "BOJA (PDF)"
+        },
+        {
+          "source": "boja",
+          "url": "https://www.juntadeandalucia.es/boja/2026/232/21",
+          "reference": "disposition.2026.232.21",
+          "label": "BOJA"
+        }
+      ],
+      "locality": "",
+      "province": "",
+      "scope": "Andalucia",
+      "group": "",
+      "positions": null,
+      "access": "MIXTO",
+      "qualification_text": "adas en esta fase por el Tribunal Calificador, la titulación requerida en la convocatoria, aquellas personas aspirantes que figuran excluidas del procedimiento selectivo de concurso-oposición por no acreditar dicha titulación requerida, deberán, en el plazo de quince días hábiles, a contar desde el día hábil siguiente al de publicación de la presente resolución en el Boletín Oficial de la Junta de Andalucía, subsanar la falta o aportar, junto a la correspondiente alegación, los documentos acreditativos de la concurrencia de dicho requisito de acceso. Sevilla, 26 de noviembre de 2026.- El Director General, José Luis Sedeño Ferrer. ANEXO Causas de exclusión E03 DESISTIMIENTO E04 TIENE RECONOCIDA UNA INVALIDEZ TOT",
+      "compatibility": "REVISAR",
+      "deadline": null,
+      "deadline_confirmed": false,
+      "status": "NOTAS",
+      "exam_date": null,
+      "exam_time": null,
+      "exam_place": "",
+      "priority": 5,
+      "special_process": "JUNTA_INFORMATICA",
+      "id": "4d8b86ee-319f-4659-baad-db92d32ce478",
+      "aliases": [],
+      "category": "TRACKING",
+      "review_reason": "grupo no permitido o no confirmado (solo B/C1); titulacion compatible no confirmada",
+      "followed": false,
+      "last_seen": "2026-12-02T04:35:53+00:00",
+      "last_changed": "2026-12-02T04:35:53+00:00",
+      "history": [],
+      "exam_date_provisional": null
+    },
     {
       "source": "boe",
       "source_id": "ef6cef04-c04a-47a8-83e2-066f6f8130da",
@@ -47,7 +97,7 @@
       "category": "REVIEW",
       "review_reason": "grupo no permitido o no confirmado (solo B/C1); titulacion compatible no confirmada",
       "followed": true,
-      "last_seen": "2026-11-30T20:19:49+00:00",
+      "last_seen": "2026-12-02T04:35:43+00:00",
       "last_changed": "2026-11-30T20:19:49+00:00",
       "history": [
         {
@@ -218,7 +268,7 @@
       "category": "TRACKING",
       "review_reason": "grupo no permitido o no confirmado (solo B/C1); titulacion compatible no confirmada",
       "followed": false,
-      "last_seen": "2026-11-30T20:26:34+00:00",
+      "last_seen": "2026-12-02T04:41:35+00:00",
       "last_changed": "2026-10-06T19:10:02+00:00",
       "history": [
         {
@@ -417,15 +467,15 @@
   "sources": [
     {
       "source": "ayuntamiento_jaen",
-      "started_at": "2026-11-30T20:26:36+00:00",
+      "started_at": "2026-12-02T04:41:38+00:00",
       "status": "OK",
       "items_found": 0,
       "error": "",
-      "last_covered_through": "2026-11-30"
+      "last_covered_through": "2026-12-02"
     },
     {
       "source": "ayuntamiento_martos",
-      "started_at": "2026-11-30T20:25:59+00:00",
+      "started_at": "2026-12-02T04:41:06+00:00",
       "status": "PARTIAL",
       "items_found": 2,
       "error": "ayuntamiento_martos: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48532/acta-del-tribunal-de-seleccion-de-la-fase-de-oposicion-supuesto-practico-de-una-plaza-de-ingeniero-de-informatica-de-fecha-23-de-julio-de-2026-vacante-en-la-plantilla-de-personal-funcionario-del-e.pdf (ValueError); PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48380/acta-del-tribunal-calificador-del-proceso-selectivo-para-la-provision-mediante-oposicion-libre-de-una-plaza-de-ingeniero-a-informatico-a-celebrada-el-dia-17-de-julio-de-2026-relativa-a-la-lectura.pdf (ValueError); PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48303/acta-del-tribunal-de-seleccion-fase-de-oposicion-de-una-plaza-de-ingeniero-a-informatico-a-de-fecha-14-de-julio-de-2026-por-el-sistema-de-oposicion-libre-y-fecha-para-la-lectura-del-ejercicio.pdf (ValueError)",
@@ -433,39 +483,39 @@
     },
     {
       "source": "ayuntamiento_torredelcampo",
-      "started_at": "2026-11-30T20:26:34+00:00",
+      "started_at": "2026-12-02T04:41:35+00:00",
       "status": "OK",
       "items_found": 0,
       "error": "",
-      "last_covered_through": "2026-11-30"
+      "last_covered_through": "2026-12-02"
     },
     {
       "source": "boe",
-      "started_at": "2026-11-30T20:19:48+00:00",
+      "started_at": "2026-12-02T04:35:40+00:00",
       "status": "OK",
-      "items_found": 1,
+      "items_found": 4,
       "error": "",
-      "last_covered_through": "2026-11-30"
+      "last_covered_through": "2026-12-02"
     },
     {
       "source": "boja",
-      "started_at": "2026-11-30T20:19:49+00:00",
+      "started_at": "2026-12-02T04:35:43+00:00",
       "status": "OK",
-      "items_found": 3,
+      "items_found": 12,
       "error": "",
-      "last_covered_through": "2026-11-30"
+      "last_covered_through": "2026-12-02"
     },
     {
       "source": "bop_jaen",
-      "started_at": "2026-11-30T20:19:51+00:00",
+      "started_at": "2026-12-02T04:35:53+00:00",
       "status": "ERROR",
       "items_found": 0,
-      "error": "ConnectionError: HTTPSConnectionPool(host='bophistorico.dipujaen.es', port=443): Max retries exceeded with url: /results.vm?c=1&f=&l=100&lang=es&o=&p=0&s=0&t=-creation&view=boletin&d=creation&d=2026&d=11&d=24&d=2026&d=11&d=30 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='bophistorico.dipujaen.es', port=443): Read timed out. (read timeout=25)\"))",
+      "error": "ConnectionError: HTTPSConnectionPool(host='bophistorico.dipujaen.es', port=443): Max retries exceeded with url: /results.vm?c=1&f=&l=100&lang=es&o=&p=0&s=0&t=-creation&view=boletin&d=creation&d=2026&d=11&d=24&d=2026&d=12&d=02 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='bophistorico.dipujaen.es', port=443): Read timed out. (read timeout=25)\"))",
       "last_covered_through": "2026-11-24"
     },
     {
       "source": "diputacion_jaen",
-      "started_at": "2026-11-30T20:26:47+00:00",
+      "started_at": "2026-12-02T04:41:49+00:00",
       "status": "ERROR",
       "items_found": 0,
       "error": "ConnectionError: HTTPSConnectionPool(host='sede.dipujaen.es', port=443): Max retries exceeded with url: /api/tablon/getall (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='sede.dipujaen.es', port=443): Read timed out. (read timeout=25)\"))",
@@ -473,27 +523,27 @@
     },
     {
       "source": "iaap",
-      "started_at": "2026-11-30T20:23:19+00:00",
-      "status": "ERROR",
+      "started_at": "2026-12-02T04:39:21+00:00",
+      "status": "PARTIAL",
       "items_found": 0,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.juntadeandalucia.es', port=443): Max retries exceeded with url: /organismos/iaap/servicios/anuncios.html?f%5B0%5D=areas_de_actividad_iaap%3A2317 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+      "error": "iaap: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: portalempleopublico.juntadeandalucia.es: ConnectTimeout",
       "last_covered_through": "2026-10-30"
     },
     {
       "source": "sas",
-      "started_at": "2026-11-30T20:19:33+00:00",
+      "started_at": "2026-12-02T04:35:35+00:00",
       "status": "OK",
       "items_found": 1,
       "error": "",
-      "last_covered_through": "2026-11-30"
+      "last_covered_through": "2026-12-02"
     },
     {
       "source": "universidad_jaen",
-      "started_at": "2026-11-30T20:28:31+00:00",
+      "started_at": "2026-12-02T04:43:34+00:00",
       "status": "OK",
       "items_found": 2,
       "error": "",
-      "last_covered_through": "2026-11-30"
+      "last_covered_through": "2026-12-02"
     }
   ]
 }
