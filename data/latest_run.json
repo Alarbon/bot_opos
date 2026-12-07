@@ -1,22 +1,22 @@
 {
-  "run_id": "47672984195",
+  "run_id": "47915920043",
   "event": "schedule",
-  "url": "https://github.com/Alarbon/bot_opos/actions/runs/47672984195",
+  "url": "https://github.com/Alarbon/bot_opos/actions/runs/47915920043",
   "status": "success",
-  "finished_at": "2026-12-06T16:29:13.585198+00:00",
-  "started_at": "2026-12-06T17:26:17.290169+01:00",
+  "finished_at": "2026-12-07T20:53:18.246398+00:00",
+  "started_at": "2026-12-07T21:50:25.251779+01:00",
   "collection": {
     "sources_attempted": 10,
-    "fetched": 5,
+    "fetched": 6,
     "included": 1,
     "created": 0,
     "updated": 0,
     "unchanged": 1,
-    "filtered": 4,
+    "filtered": 5,
     "reminders": 0,
     "errors": {},
     "warnings": {
-      "bop_jaen": "BOP de Jaén: archivo oficial disponible hasta 2026-12-04; 2026-12-06 pendiente de indexación",
+      "bop_jaen": "BOP de Jaén: archivo oficial disponible hasta 2026-12-04; 2026-12-07 pendiente de indexación",
       "iaap": "iaap: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: portalempleopublico.juntadeandalucia.es: ConnectTimeout",
       "ayuntamiento_martos": "ayuntamiento_martos: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48532/acta-del-tribunal-de-seleccion-de-la-fase-de-oposicion-supuesto-practico-de-una-plaza-de-ingeniero-de-informatica-de-fecha-23-de-julio-de-2026-vacante-en-la-plantilla-de-personal-funcionario-del-e.pdf (ValueError); PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48380/acta-del-tribunal-calificador-del-proceso-selectivo-para-la-provision-mediante-oposicion-libre-de-una-plaza-de-ingeniero-a-informatico-a-celebrada-el-dia-17-de-julio-de-2026-relativa-a-la-lectura.pdf (ValueError); PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48303/acta-del-tribunal-de-seleccion-fase-de-oposicion-de-una-plaza-de-ingeniero-a-informatico-a-de-fecha-14-de-julio-de-2026-por-el-sistema-de-oposicion-libre-y-fecha-para-la-lectura-del-ejercicio.pdf (ValueError)"
     },
@@ -26,40 +26,40 @@
     "notified_new": 0,
     "silent_new": 0,
     "pending_notifications": 0,
-    "duration_seconds": 171.0,
+    "duration_seconds": 167.0,
     "sources": {
       "sas": {
-        "window_start": "2026-12-05",
+        "window_start": "2026-12-06",
         "found": 1,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-06",
+        "covered_through": "2026-12-07",
         "detail": "",
-        "duration_seconds": 5.4
+        "duration_seconds": 5.7
       },
       "boe": {
-        "window_start": "2026-12-05",
-        "found": 0,
+        "window_start": "2026-12-06",
+        "found": 1,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-06",
+        "covered_through": "2026-12-07",
         "detail": "",
-        "duration_seconds": 1.2
+        "duration_seconds": 1.0
       },
       "boja": {
-        "window_start": "2026-12-05",
+        "window_start": "2026-12-06",
         "found": 0,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-06",
+        "covered_through": "2026-12-07",
         "detail": "",
-        "duration_seconds": 13.3
+        "duration_seconds": 11.5
       },
       "bop_jaen": {
         "window_start": "2026-12-04",
@@ -69,8 +69,8 @@
         "updated": 0,
         "status": "PARTIAL",
         "covered_through": "2026-12-04",
-        "detail": "BOP de Jaén: archivo oficial disponible hasta 2026-12-04; 2026-12-06 pendiente de indexación",
-        "duration_seconds": 3.1
+        "detail": "BOP de Jaén: archivo oficial disponible hasta 2026-12-04; 2026-12-07 pendiente de indexación",
+        "duration_seconds": 5.2
       },
       "iaap": {
         "window_start": "2026-10-30",
@@ -92,51 +92,51 @@
         "status": "PARTIAL",
         "covered_through": null,
         "detail": "ayuntamiento_martos: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48532/acta-del-tribunal-de-seleccion-de-la-fase-de-oposicion-supuesto-practico-de-una-plaza-de-ingeniero-de-informatica-de-fecha-23-de-julio-de-2026-vacante-en-la-plantilla-de-personal-funcionario-del-e.pdf (ValueError); PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-pl",
-        "duration_seconds": 28.5
+        "duration_seconds": 23.0
       },
       "ayuntamiento_torredelcampo": {
-        "window_start": "2026-12-05",
+        "window_start": "2026-12-06",
         "found": 0,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-06",
+        "covered_through": "2026-12-07",
         "detail": "",
-        "duration_seconds": 1.9
+        "duration_seconds": 2.0
       },
       "ayuntamiento_jaen": {
-        "window_start": "2026-12-05",
+        "window_start": "2026-12-06",
         "found": 0,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-06",
+        "covered_through": "2026-12-07",
         "detail": "",
-        "duration_seconds": 10.1
+        "duration_seconds": 11.0
       },
       "diputacion_jaen": {
-        "window_start": "2026-12-05",
+        "window_start": "2026-12-06",
         "found": 0,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-06",
+        "covered_through": "2026-12-07",
         "detail": "",
         "duration_seconds": 1.1
       },
       "universidad_jaen": {
-        "window_start": "2026-12-05",
+        "window_start": "2026-12-06",
         "found": 2,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-06",
+        "covered_through": "2026-12-07",
         "detail": "",
-        "duration_seconds": 1.4
+        "duration_seconds": 1.5
       }
     },
     "outcome": "PARTIAL"
