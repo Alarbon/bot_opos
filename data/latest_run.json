@@ -1,26 +1,26 @@
 {
-  "run_id": "50851609700",
+  "run_id": "51090249501",
   "event": "schedule",
-  "url": "https://github.com/Alarbon/bot_opos/actions/runs/50851609700",
+  "url": "https://github.com/Alarbon/bot_opos/actions/runs/51090249501",
   "status": "success",
-  "finished_at": "2026-12-21T16:58:36.309499+00:00",
-  "started_at": "2026-12-21T17:55:51.312308+01:00",
+  "finished_at": "2026-12-22T15:06:55.711246+00:00",
+  "started_at": "2026-12-22T16:04:04.660632+01:00",
   "collection": {
     "sources_attempted": 10,
-    "fetched": 11,
+    "fetched": 15,
     "included": 1,
     "created": 0,
     "updated": 0,
     "unchanged": 1,
-    "filtered": 10,
+    "filtered": 14,
     "reminders": 0,
     "errors": {
       "ayuntamiento_jaen": "SSLError: HTTPSConnectionPool(host='sede.aytojaen.es', port=443): Max retries exceeded with url: /sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))"
     },
     "warnings": {
-      "bop_jaen": "BOP de Jaén: archivo oficial disponible hasta 2026-12-18; 2026-12-21 pendiente de indexación",
-      "iaap": "iaap: sin cobertura acreditada desde hace 52 días; solo se consultan los últimos 45 (revisa manualmente hasta 2026-11-05); iaap: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: portalempleopublico.juntadeandalucia.es: ConnectTimeout",
-      "ayuntamiento_martos": "ayuntamiento_martos: sin cobertura acreditada desde hace 50 días; solo se consultan los últimos 45 (revisa manualmente hasta 2026-11-05); ayuntamiento_martos: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48532/acta-del-tribunal-de-seleccion-de-la-fase-de-oposicion-supuesto-practico-de-una-plaza-de-ingeniero-de-informatica-de-fecha-23-de-julio-de-2026-vacante-en-la-plantilla-de-personal-funcionario-del-e.pdf (ValueError); PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48380/acta-del-tribunal-calificador-del-proceso-selectivo-para-la-provision-mediante-oposicion-libre-de-una-plaza-de-ingeniero-a-informatico-a-celebrada-el-dia-17-de-julio-de-2026-relativa-a-la-lectura.pdf (ValueError); PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48303/acta-del-tribunal-de-seleccion-fase-de-oposicion-de-una-plaza-de-ingeniero-a-informatico-a-de-fecha-14-de-julio-de-2026-por-el-sistema-de-oposicion-libre-y-fecha-para-la-lectura-del-ejercicio.pdf (ValueError)"
+      "bop_jaen": "BOP de Jaén: archivo oficial disponible hasta 2026-12-18; 2026-12-22 pendiente de indexación",
+      "iaap": "iaap: sin cobertura acreditada desde hace 53 días; solo se consultan los últimos 45 (revisa manualmente hasta 2026-11-06); iaap: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: portalempleopublico.juntadeandalucia.es: ConnectTimeout",
+      "ayuntamiento_martos": "ayuntamiento_martos: sin cobertura acreditada desde hace 51 días; solo se consultan los últimos 45 (revisa manualmente hasta 2026-11-06); ayuntamiento_martos: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48532/acta-del-tribunal-de-seleccion-de-la-fase-de-oposicion-supuesto-practico-de-una-plaza-de-ingeniero-de-informatica-de-fecha-23-de-julio-de-2026-vacante-en-la-plantilla-de-personal-funcionario-del-e.pdf (ValueError); PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48380/acta-del-tribunal-calificador-del-proceso-selectivo-para-la-provision-mediante-oposicion-libre-de-una-plaza-de-ingeniero-a-informatico-a-celebrada-el-dia-17-de-julio-de-2026-relativa-a-la-lectura.pdf (ValueError); PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48303/acta-del-tribunal-de-seleccion-fase-de-oposicion-de-una-plaza-de-ingeniero-a-informatico-a-de-fecha-14-de-julio-de-2026-por-el-sistema-de-oposicion-libre-y-fecha-para-la-lectura-del-ejercicio.pdf (ValueError)"
     },
     "compatible": 0,
     "review": 1,
@@ -28,40 +28,40 @@
     "notified_new": 0,
     "silent_new": 0,
     "pending_notifications": 0,
-    "duration_seconds": 160.1,
+    "duration_seconds": 165.1,
     "sources": {
       "sas": {
-        "window_start": "2026-12-20",
+        "window_start": "2026-12-21",
         "found": 1,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-21",
+        "covered_through": "2026-12-22",
         "detail": "",
-        "duration_seconds": 5.4
+        "duration_seconds": 7.2
       },
       "boe": {
-        "window_start": "2026-12-20",
-        "found": 0,
+        "window_start": "2026-12-21",
+        "found": 1,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-21",
+        "covered_through": "2026-12-22",
         "detail": "",
-        "duration_seconds": 1.3
+        "duration_seconds": 2.1
       },
       "boja": {
-        "window_start": "2026-12-20",
-        "found": 6,
+        "window_start": "2026-12-21",
+        "found": 9,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-21",
+        "covered_through": "2026-12-22",
         "detail": "",
-        "duration_seconds": 9.9
+        "duration_seconds": 9.8
       },
       "bop_jaen": {
         "window_start": "2026-12-18",
@@ -71,41 +71,41 @@
         "updated": 0,
         "status": "PARTIAL",
         "covered_through": "2026-12-18",
-        "detail": "BOP de Jaén: archivo oficial disponible hasta 2026-12-18; 2026-12-21 pendiente de indexación",
-        "duration_seconds": 3.2
+        "detail": "BOP de Jaén: archivo oficial disponible hasta 2026-12-18; 2026-12-22 pendiente de indexación",
+        "duration_seconds": 3.3
       },
       "iaap": {
-        "window_start": "2026-11-06",
+        "window_start": "2026-11-07",
         "found": 0,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "PARTIAL",
         "covered_through": null,
-        "detail": "iaap: sin cobertura acreditada desde hace 52 días; solo se consultan los últimos 45 (revisa manualmente hasta 2026-11-05); iaap: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: portalempleopublico.juntadeandalucia.es: ConnectTimeout",
-        "duration_seconds": 105.3
+        "detail": "iaap: sin cobertura acreditada desde hace 53 días; solo se consultan los últimos 45 (revisa manualmente hasta 2026-11-06); iaap: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: portalempleopublico.juntadeandalucia.es: ConnectTimeout",
+        "duration_seconds": 107.6
       },
       "ayuntamiento_martos": {
-        "window_start": "2026-11-06",
+        "window_start": "2026-11-07",
         "found": 2,
         "included": 1,
         "created": 0,
         "updated": 0,
         "status": "PARTIAL",
         "covered_through": null,
-        "detail": "ayuntamiento_martos: sin cobertura acreditada desde hace 50 días; solo se consultan los últimos 45 (revisa manualmente hasta 2026-11-05); ayuntamiento_martos: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48532/acta-del-tribunal-de-seleccion-de-la-fase-de-oposicion-supuesto-practico-de-una-plaza-de-ingeniero-de-informatica-de-fecha-23-de-julio-de-2026-vaca",
-        "duration_seconds": 23.6
+        "detail": "ayuntamiento_martos: sin cobertura acreditada desde hace 51 días; solo se consultan los últimos 45 (revisa manualmente hasta 2026-11-06); ayuntamiento_martos: procesamiento parcial; listados o documentos pendientes o con formato no reconocido: PDF pendiente: https://martos.es/download/1254/convocatoria-bases-1-plaza-de-ingeniero-a-informatico-a/48532/acta-del-tribunal-de-seleccion-de-la-fase-de-oposicion-supuesto-practico-de-una-plaza-de-ingeniero-de-informatica-de-fecha-23-de-julio-de-2026-vaca",
+        "duration_seconds": 25.1
       },
       "ayuntamiento_torredelcampo": {
-        "window_start": "2026-12-20",
+        "window_start": "2026-12-21",
         "found": 0,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-21",
+        "covered_through": "2026-12-22",
         "detail": "",
-        "duration_seconds": 1.6
+        "duration_seconds": 2.1
       },
       "ayuntamiento_jaen": {
         "window_start": "2026-12-16",
@@ -115,29 +115,29 @@
         "updated": 0,
         "status": "ERROR",
         "detail": "SSLError: HTTPSConnectionPool(host='sede.aytojaen.es', port=443): Max retries exceeded with url: /sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS2_EMPLEO (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
-        "duration_seconds": 4.8
+        "duration_seconds": 5.0
       },
       "diputacion_jaen": {
-        "window_start": "2026-12-20",
+        "window_start": "2026-12-21",
         "found": 0,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-21",
+        "covered_through": "2026-12-22",
         "detail": "",
-        "duration_seconds": 3.3
+        "duration_seconds": 1.4
       },
       "universidad_jaen": {
-        "window_start": "2026-12-20",
+        "window_start": "2026-12-21",
         "found": 2,
         "included": 0,
         "created": 0,
         "updated": 0,
         "status": "OK",
-        "covered_through": "2026-12-21",
+        "covered_through": "2026-12-22",
         "detail": "",
-        "duration_seconds": 1.8
+        "duration_seconds": 1.5
       }
     },
     "outcome": "PARTIAL"
